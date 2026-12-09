@@ -1,4 +1,4 @@
-TARGET := iphone:clang:16.5:14.0
+TARGET := iphone:clang:18.1:18.0
 ARCHS = arm64 arm64e
 THEOS_PACKAGE_SCHEME = rootless
 
@@ -10,7 +10,7 @@ LockScreenRestorePrefs_FILES = LSRRootListController.m
 LockScreenRestorePrefs_FRAMEWORKS = UIKit
 LockScreenRestorePrefs_PRIVATE_FRAMEWORKS = Preferences FrontBoardServices SpringBoardServices
 LockScreenRestorePrefs_INSTALL_PATH = /Library/PreferenceBundles
-LockScreenRestorePrefs_CFLAGS = -fobjc-arc
+LockScreenRestorePrefs_CFLAGS = -fobjc-arc -I../include
 
 include $(THEOS_MAKE_PATH)/bundle.mk
 

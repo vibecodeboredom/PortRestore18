@@ -1,6 +1,6 @@
-// LockScreenRestore — iOS 15 "Settings > Wallpaper" page on iOS 16.
+// LockScreenRestore — iOS 15 "Settings > Wallpaper" page on iOS 18.1.
 //
-// Settings: iOS 16's page (a SwiftUI poster carousel started by WSWallpaperSettingsCoordinator)
+// Settings: iOS 18's page (a SwiftUI poster carousel started by WSWallpaperSettingsCoordinator)
 // is replaced by the iOS 15 one: "Choose a New Wallpaper", a lock screen and a home screen
 // preview side by side, and "Dark Appearance Dims Wallpaper". Choose opens iOS's own legacy
 // album list (still shipped for iPadOS).
@@ -1776,12 +1776,12 @@ static void LSRAddSettingsPageMethods(Class cls) {
 %ctor {
     NSString *process = [NSProcessInfo processInfo].processName;
     NSDictionary *prefs = LSRPanePrefs();
-    // Part of "iOS 15 Live Wallpaper": switched off, Settings > Wallpaper is iOS 16's again.
+    // Part of "iOS 15 Live Wallpaper": switched off, Settings > Wallpaper is iOS 18's again.
     if (!LSRPanePrefEnabled(prefs, @"liveWallpaperEnabled", YES)) return;
     if ([process isEqualToString:@"Preferences"]) {
-        // Built against iOS 16's Settings; elsewhere keep the system page (iOS 17 moved things
+        // Built against iOS 18's Settings; elsewhere keep the system page (iOS 17 moved things
         // around, and our lock screen wallpaper doesn't run there yet).
-        if ([NSProcessInfo processInfo].operatingSystemVersion.majorVersion != 16) return;
+        if ([NSProcessInfo processInfo].operatingSystemVersion.majorVersion != 18) return;
         // Loaded on demand by Settings; load it now so the coordinator class exists to hook.
         dlopen("/System/Library/PrivateFrameworks/Settings/WallpaperSettings.framework/WallpaperSettings", RTLD_NOW);
         // Only replace the page if everything it hooks exists here; a missing class leaves

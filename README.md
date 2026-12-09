@@ -7,12 +7,12 @@
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/aronsz26/LockScreenRestore?label=release&color=1E6FE0" alt="Latest release"></a>
   <a href="https://aronsz26.github.io/"><img src="https://img.shields.io/badge/repo-aronsz26.github.io-1E6FE0?logo=github&logoColor=white" alt="Sileo repo"></a>
-  <img src="https://img.shields.io/badge/iOS-16-555555?logo=apple&logoColor=white" alt="iOS 16">
+  <img src="https://img.shields.io/badge/iOS-18.1-555555?logo=apple&logoColor=white" alt="iOS 18.1">
   <img src="https://img.shields.io/badge/jailbreak-rootless-555555" alt="Rootless">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License MIT"></a>
 </p>
 
-Brings the iOS 15 lock screen back to iOS 16: clock, notifications, music player, unlock animation, live and dynamic wallpapers and the old **Settings → Wallpaper** page. Every part has its own switch.
+Brings the iOS 15 lock screen back to iOS 18.1: clock, notifications, music player, unlock animation, live and dynamic wallpapers and the old **Settings → Wallpaper** page. Every part has its own switch.
 
 <p align="center">
   <img src="screenshots/lockscreen.png" width="200" alt="Lock screen with the iOS 15 clock, padlock and Focus pill">
@@ -48,15 +48,14 @@ Switches are in **Settings → Tweaks → LockScreenRestore** and apply after **
 
 | iPhone | iOS | Status |
 | --- | --- | --- |
-| 13 Pro, 12 Pro | 16.1.1, 16.5 | tested |
-| X, 11, 8 Plus | 16.7, 16.1, 16.2 | reported working by users |
-| other iPhones without Dynamic Island | 16.x | should work, untested |
-| 14 Pro and newer (Dynamic Island) | 16.x | installs, but not adjusted |
+| 13 Pro, 12 Pro | 18.1 | port in progress, untested on device |
+| other iPhones without Dynamic Island | 18.1 | should work, untested |
+| 14 Pro and newer (Dynamic Island) | 18.1 | installs, but not adjusted |
 
-Rootless jailbreaks (tested with Dopamine) on iOS 16 only; the package does not install on iOS 17 and later.
+Rootless jailbreaks (tested with Dopamine) on iOS 18.1 only; the package does not install on other iOS versions. Dopamine 3 supports iOS 18.x only on A12/A13 devices; A14 and newer has no jailbreak on iOS 18.1.
 
 > [!NOTE]
-> Support for iOS 17 and later is planned. I'm busy with other projects right now, so it will take a while.
+> This is a community port of the iOS 16 original to iOS 18.1. The Settings → Wallpaper page is the highest-risk part and needs on-device testing.
 
 > [!TIP]
 > If your iPhone lands in Safe Mode, turn the part that caused it off in the tweak's settings or uninstall the package, and please open an issue.
@@ -68,7 +67,7 @@ export THEOS=~/theos
 make package FINALPACKAGE=1
 ```
 
-Needs [Theos](https://theos.dev) and the iOS 16.5 SDK. Without `FINALPACKAGE=1`, debug tools for SSH testing are built in (`DebugTools.m`).
+Needs [Theos](https://theos.dev) and the iOS 18.1 SDK. Without `FINALPACKAGE=1`, debug tools for SSH testing are built in (`DebugTools.m`).
 
 ## License
 

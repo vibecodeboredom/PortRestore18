@@ -27,7 +27,7 @@ static NSString *LSRModelIdentifier(void) {
     return model;
 }
 
-// Every iPhone that runs iOS 16.
+// Every iPhone that runs iOS 18.
 static NSString *LSRDeviceName(NSString *model) {
     NSDictionary<NSString *, NSString *> *names = @{
         @"iPhone10,1": @"iPhone 8", @"iPhone10,4": @"iPhone 8",

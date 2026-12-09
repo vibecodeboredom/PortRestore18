@@ -1,4 +1,4 @@
-// LockScreenRestore — iOS 15 lock screen look on iOS 16 (rootless):
+// LockScreenRestore — iOS 15 lock screen look on iOS 18.1 (rootless):
 // thin white clock, date below it as "Sunday, September 27", focus pill under the date, big
 // padlock that stays open after Face ID, notifications listed top-down under the clock, no
 // vibrancy tint, no depth effect, no widgets, iOS 15 music player, live wallpapers.
