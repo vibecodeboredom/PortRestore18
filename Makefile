@@ -13,7 +13,11 @@ include $(THEOS)/makefiles/common.mk
 TWEAK_NAME = LockScreenRestore
 
 LockScreenRestore_FILES = Tweak.xm LSRWallpaperPane.xm DebugTools.m
-LockScreenRestore_CFLAGS = -fobjc-arc
+# -Wno-deprecated-declarations: the tweak overrides traitCollectionDidChange:,
+# deprecated in iOS 17.0 (use UITraitChangeObservable instead). The override
+# still works at runtime; silencing keeps the iOS 18.1 SDK build green
+# without rewriting the trait-change handling. Revisit if Apple removes it.
+LockScreenRestore_CFLAGS = -fobjc-arc -Wno-deprecated-declarations
 LockScreenRestore_FRAMEWORKS = UIKit Foundation CoreText AVFoundation CoreMedia ImageIO CoreMotion
 
 include $(THEOS_MAKE_PATH)/tweak.mk
