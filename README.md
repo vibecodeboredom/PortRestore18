@@ -2,7 +2,7 @@
   <img src="depiction/icon.png" width="160" alt="LockScreenRestore">
 </p>
 
-<h1 align="center">LockScreenRestore</h1>
+<h1 align="center">PortRestore 18</h1>
 
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/aronsz26/LockScreenRestore?label=release&color=1E6FE0" alt="Latest release"></a>
