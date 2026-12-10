@@ -14,6 +14,8 @@
 
 Brings the iOS 15 lock screen back to iOS 18.1: clock, notifications, music player, unlock animation, live and dynamic wallpapers and the old **Settings → Wallpaper** page. Every part has its own switch.
 
+> This iOS 18.1 port was vibe-coded.
+
 <p align="center">
   <img src="screenshots/lockscreen.png" width="200" alt="Lock screen with the iOS 15 clock, padlock and Focus pill">
   &nbsp;
