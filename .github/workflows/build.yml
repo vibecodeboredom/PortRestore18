@@ -34,7 +34,7 @@ jobs:
           ditto iPhoneOS18.1.sdk "$THEOS/sdks/iPhoneOS18.1.sdk"
 
       - name: Build package
-        run: make package DEBUG=0 FINALPACKAGE=1
+        run: make package DEBUG=1
 
       - name: Upload .deb
         uses: actions/upload-artifact@v4
